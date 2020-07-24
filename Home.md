@@ -1,3 +1,3 @@
 Welcome to the jekyll-rdf wiki!
 
-check out [file](test/cases/easyMWE.sh)
+check out [file](jekyll-rdf/test/cases/easyMWE.sh)
